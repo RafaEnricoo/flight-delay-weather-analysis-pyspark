@@ -1,0 +1,11 @@
+# Dataset diunduh dari Kaggle (flights.csv melebihi batas 100 MB GitHub)
+dataset/
+*.csv
+*.zip
+*.parquet/
+
+.ipynb_checkpoints/
+__pycache__/
+spark-warehouse/
+metastore_db/
+derby.log
