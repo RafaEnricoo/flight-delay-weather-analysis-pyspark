@@ -73,7 +73,7 @@ Spark memakai memori 4 GB yang diatur dari dalam notebook. Dataset tidak diserta
 - Waktu keberangkatan hanya berupa empat kelompok, bukan jam pasti.
 - Data cuaca bersifat harian, dan model memakai cuaca yang benar-benar terjadi, bukan prakiraan.
 - Alasan pembatalan tidak tersedia.
-- Nilai kosong sudah diisi oleh pembuat dataset tanpa penjelasan caranya.
+- Dataset tidak memiliki nilai kosong, dan pembuatnya tidak menjelaskan cara pembersihannya.
 - Model dilatih dan diuji dengan sampel 10% data.
 
 ## Anggota Kelompok
