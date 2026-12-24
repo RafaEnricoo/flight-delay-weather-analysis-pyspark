@@ -60,13 +60,12 @@ Penerbangan disebut **terlambat** jika tiba **15 menit atau lebih** setelah jadw
 ## Alur Pengolahan Data
 
 ```mermaid
-flowchart LR
-    A[4 file CSV] --> B[Eksplorasi]
-    B --> C[Cleansing]
-    C --> D[Join cuaca<br/>dan koordinat]
-    D --> E[(Parquet)]
-    E --> F[Spark SQL<br/>dan visualisasi]
-    E --> G[Spark MLlib]
+flowchart TD
+    A[4 file CSV] --> B[Eksplorasi dan cleansing]
+    B --> C[Join cuaca dan koordinat]
+    C --> D[(Parquet)]
+    D --> E[Spark SQL dan visualisasi]
+    D --> F[Spark MLlib]
 ```
 
 1. **Eksplorasi:** memeriksa tipe data, statistik deskriptif, nilai kosong, dan nilai kategori yang janggal.
