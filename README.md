@@ -29,6 +29,10 @@ Penerbangan disebut terlambat jika tiba 15 menit atau lebih setelah jadwal. Dari
 
 ![Persentase terlambat menurut hari dan bagian hari](images/hari-dan-bagian-hari.png)
 
+Hari terburuk adalah 11 Januari (61,74% terlambat), dan hari terbaik 23 November (4,68%).
+
+![Kalender persentase terlambat tiap hari sepanjang 2023](images/kalender-harian.png)
+
 ## Model Prediksi
 
 Model hanya memakai informasi yang dapat diketahui sebelum pesawat berangkat: jadwal, maskapai, bandara, umur pesawat, dan cuaca. Kolom seperti `Dep_Delay` tidak dipakai karena membocorkan jawaban. Data latih dan data uji dipisah berdasarkan tanggal supaya model tidak menghafal cuaca pada hari yang sama.
